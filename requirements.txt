@@ -1,0 +1,2 @@
+flask==3.0.0
+# Add any other dependencies your project uses
